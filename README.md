@@ -5,7 +5,7 @@
   ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
   ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
   ![Linux](https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=white)
-  ![License](https://img.shields.io/github/license/DjWozz/Python-File-Organizer)
+  ![License](https://img.shields.io/github/license/DjWozz/Cluttered-File-Organizer)
 </div>
 
 
